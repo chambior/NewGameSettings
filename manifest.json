@@ -1,0 +1,10 @@
+{
+    "Name": "New Game Settings",
+    "Author": "chambior",
+    "Version": "1.0.0",
+    "Description": "Applies your own keybinds and settings to every new game.",
+    "UniqueID": "chambior.NewGameSettings",
+    "UpdateKeys": [ "GitHub:chambior/NewGameSettings" ],
+    "EntryDll": "NewGameSettings.dll",
+    "MinimumApiVersion": "4.0.0"
+}
